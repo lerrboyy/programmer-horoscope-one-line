@@ -21,7 +21,7 @@ answer it in a panic.
 clears only the contents of the output directory, never the directory itself.
 
 ```sh
-npx tsx main.ts   # or: node --loader ts-node/esm main.ts
+node main.ts
 ```
 
 Verify the output:
